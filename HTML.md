@@ -1,6 +1,6 @@
 Welcome to the html wiki!
 
-<h2>HTML & CSS</h2>
+<h1>HTML</h1>
 <p>Die Hypertext Markup Language ist eine textbasierte Auszeichnungssprache zur Strukturierung elektronischer Dokumente wie Texte mit Hyperlinks, Bildern und anderen Inhalten. HTML-Dokumente sind die Grundlage des World Wide Web und werden von Webbrowsern dargestellt.</p>
 
 <h2>Client & Server</h2>
