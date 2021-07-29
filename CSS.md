@@ -4,7 +4,7 @@
 ` /* kommentar */ `
 
 <h2>Einbindung</h2>
-` <link rel="stylesheet" type="text/css" href="style.css"> `
+<link rel="stylesheet" type="text/css" href="style.css">
         - style-Attribut
         - style-Tag
         - link-Tag (externe Datei)
